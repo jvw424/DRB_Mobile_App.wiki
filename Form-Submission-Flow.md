@@ -1,6 +1,7 @@
 Below are the instruction to complete a daily revenue report from start to finish. The instructions will also cover edge cases and special features of the form.
 
 # Selecting a Location
+
 To start filling out a form a location must be selected. Currently there are 2 ways to select a location.
 
 <div  style="display: flex; align-items: flex-start;">
@@ -11,7 +12,6 @@ To start filling out a form a location must be selected. Currently there are 2 w
 2. **Locate Me** - Uses the devices current location to automatically select which parking site the user is at
 
 > Note: after initial testing the **Select Location** option will be removed and only location will be used
-
 
 # Beginning a new Sequence
 
@@ -26,13 +26,14 @@ If the selected location has no sequences or a new sequence needs to be added hi
 > The ability to link multiple sequences to one credit card transaction list is possible. Sequences with active credit lists display above the cancel and submit buttons.
 
 # Continuing on an existing Sequence
+
 If the selected location already has a sequence or multiple. Add an attendant and click the desired sequence to continue:
 <div  style="display: flex; align-items: flex-start;">
  <img src="attendant.jpg" alt="Dashboard" width="300" style="margin-right: 20px;"/>
 </div>
 
-
 # Basic Form Filling
+
 <div  style="display: flex; align-items: flex-start;">
  <img src="shortTimes.jpg" alt="Dashboard" width="300" style="margin-right: 20px;"/>
 </div>
@@ -41,7 +42,6 @@ If the selected location already has a sequence or multiple. Add an attendant an
 - Complete the form as necessary. There is even ability to add short times and their values
 - The totals at the bottom automatically update
 
-
 # Add a Rate Change
 
 - Over the course of the day parking prices might need to be raised or lowered for the same sequence. This is possible through the "Add Rate" button at the bottom.
@@ -49,13 +49,13 @@ If the selected location already has a sequence or multiple. Add an attendant an
   
 The add rate button opens the dialog on the left and the results of changing attendant are on the right:
 
-
 <div  style="display: flex; align-items: flex-start;">
  <img src="nextRate.jpg" alt="Dashboard" width="300" style="margin-right: 20px;"/>
  <img src="rate2.jpg" alt="Dashboard" width="300" style="margin-right: 20px;"/>
 </div>
 
 # Handling Sequence Additions
+
 To edit another sequence in the same day. Hit the "Form Plus" icon in the top right it will open a series of prompts:
 
 <div  style="display: flex; align-items: flex-start;">
@@ -69,6 +69,7 @@ To edit another sequence in the same day. Hit the "Form Plus" icon in the top ri
 3. Landing page for next sequence
 
 # Submitting
+
 To complete fill out the total cash collected, the deposit bag #, and if credit transactions occurred the time of the last transaction.
 
 <div  style="display: flex; align-items: flex-start;">
@@ -76,7 +77,7 @@ To complete fill out the total cash collected, the deposit bag #, and if credit 
 </div>
 
 There are dropdowns to:
+
 - Edit Attendant Shift Times
 - View tabular breakdown
-- Add notes 
-
+- Add notes
