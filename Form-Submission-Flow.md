@@ -1,7 +1,6 @@
-# Form Submission Flow
 Below are the instruction to complete a daily revenue report from start to finish. The instructions will also cover edge cases and special features of the form.
 
-## Selecting a Location
+# Selecting a Location
 To start filling out a form a location must be selected. Currently there are 2 ways to select a location.
 
 <div  style="display: flex; align-items: flex-start;">
@@ -14,7 +13,7 @@ To start filling out a form a location must be selected. Currently there are 2 w
 > Note: after initial testing the **Select Location** option will be removed and only location will be used
 
 
-## Beginning a new Sequence
+# Beginning a new Sequence
 
 If the selected location has no sequences or a new sequence needs to be added hit the "Add Sequence" button at the bottom of the display to pull up this dialogue:
 <div  style="display: flex; align-items: flex-start;">
@@ -26,14 +25,14 @@ If the selected location has no sequences or a new sequence needs to be added hi
 
 > The ability to link multiple sequences to one credit card transaction list is possible. Sequences with active credit lists display above the cancel and submit buttons.
 
-## Continuing on an existing Sequence
+# Continuing on an existing Sequence
 If the selected location already has a sequence or multiple. Add an attendant and click the desired sequence to continue:
 <div  style="display: flex; align-items: flex-start;">
  <img src="attendant.jpg" alt="Dashboard" width="300" style="margin-right: 20px;"/>
 </div>
 
 
-## Basic Form Filling
+# Basic Form Filling
 <div  style="display: flex; align-items: flex-start;">
  <img src="shortTimes.jpg" alt="Dashboard" width="300" style="margin-right: 20px;"/>
 </div>
@@ -43,7 +42,7 @@ If the selected location already has a sequence or multiple. Add an attendant an
 - The totals at the bottom automatically update
 
 
-## Add a Rate Change
+# Add a Rate Change
 
 - Over the course of the day parking prices might need to be raised or lowered for the same sequence. This is possible through the "Add Rate" button at the bottom.
 - Similarly, a rate might not change throughout the day, but an attendant change might occur this is handled through the same button as well
@@ -56,7 +55,7 @@ The add rate button opens the dialog on the left and the results of changing att
  <img src="rate2.jpg" alt="Dashboard" width="300" style="margin-right: 20px;"/>
 </div>
 
-## Handling Sequence Additions
+# Handling Sequence Additions
 To edit another sequence in the same day. Hit the "Form Plus" icon in the top right it will open a series of prompts:
 
 <div  style="display: flex; align-items: flex-start;">
@@ -69,7 +68,7 @@ To edit another sequence in the same day. Hit the "Form Plus" icon in the top ri
 2. Choose from available sequences or add a new one
 3. Landing page for next sequence
 
-## Submitting
+# Submitting
 To complete fill out the total cash collected, the deposit bag #, and if credit transactions occurred the time of the last transaction.
 
 <div  style="display: flex; align-items: flex-start;">
