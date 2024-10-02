@@ -60,9 +60,9 @@ The add rate button opens the dialog on the left and the results of changing att
 To edit another sequence in the same day. Hit the "Form Plus" icon in the top right it will open a series of prompts:
 
 <div  style="display: flex; align-items: flex-start;">
- <img src="nextSequence.jpg" alt="Dashboard" width="300" style="margin-right: 20px;"/>
- <img src="chooseSeq.jpg" alt="Dashboard" width="300" style="margin-right: 20px;"/>
- <img src="seq2.jpg" alt="Dashboard" width="300" style="margin-right: 20px;"/>
+ <img src="nextSequence.jpg" alt="Dashboard" width="180" style="margin-right: 20px;"/>
+ <img src="chooseSeq.jpg" alt="Dashboard" width="180" style="margin-right: 20px;"/>
+ <img src="seq2.jpg" alt="Dashboard" width="180" style="margin-right: 20px;"/>
 </div>
 
 1. Similar to the rate change a new Attendant can be added to the next sequence
